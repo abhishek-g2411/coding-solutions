@@ -57,8 +57,8 @@ Explanation: The sum of -1 and 0 is -1. Therefore index1 = 1, index2 = 2. We ret
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 25.3 MB (beats 91.86%)  
-**Submitted:** 2026-12-02T18:01:23.489Z  
+**Memory:** 25.5 MB (beats 41.81%)  
+**Submitted:** 2026-12-02T18:01:41.212Z  
 
 ```cpp
 
