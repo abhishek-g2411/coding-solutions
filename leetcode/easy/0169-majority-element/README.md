@@ -44,35 +44,35 @@ Output: 2
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.9 MB  
-**Submitted:** 2027-01-01T20:29:11.954Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 42.1 MB (beats 70.20%)  
+**Submitted:** 2027-01-01T20:30:20.534Z  
 
 ```cpp
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
+
         int cnt = 0;
-        int n = nums.size();
+        int candidate = 0;
 
-        for(int i = 0; i < n; i++) {
-            cnt = 0;
+        for(int i = 0; i < nums.size(); i++) {
 
-            for(int j = 0; j < n; j++) {
-                if(nums[i] == nums[j]) {
-                    cnt++;
-                }
+            if(cnt == 0) {
+                candidate = nums[i];
             }
 
-            if(cnt > n/2) {
-                return nums[i];
+            if(nums[i] == candidate) {
+                cnt++;
+            }
+            else {
+                cnt--;
             }
         }
 
-        return -1;
+        return candidate;
     }
 };
-
 ```
 
 ---
